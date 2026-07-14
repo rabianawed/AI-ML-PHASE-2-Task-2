@@ -31,18 +31,8 @@ Telco Customer Churn dataset (IBM/Kaggle schema): 20 customer attributes (demogr
 - Churn is most strongly associated with: month-to-month contracts, shorter tenure, fiber-optic internet service, higher monthly charges, and the absence of tech support / online security add-ons.
 - Wrapping preprocessing and the model together in one `Pipeline` object means the exported `.joblib` file can be handed raw, unprocessed customer records at inference time — no separate preprocessing step is needed downstream.
 
-## Repository Structure
-```
-├── Task2_Customer_Churn_Pipeline.ipynb   # Main notebook (problem statement, EDA, pipeline, tuning, evaluation, export)
-├── data/
-│   └── telco_churn.csv                   # Dataset used
-├── model/
-│   └── churn_pipeline.joblib             # Exported production-ready pipeline
-├── images/
-│   ├── confusion_matrix.png
-│   └── model_comparison.png
-└── README.md
-```
+
+
 
 ## How to Reproduce
 ```bash
